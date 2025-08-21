@@ -13,7 +13,11 @@
       "backgroundColor": "#ffffff"
     },
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSCameraUsageDescription": "We use the camera to scan your chess board.",
+        "NSPhotoLibraryUsageDescription": "We access your photos so you can upload a chess board image."
+      }
     },
     "android": {
       "adaptiveIcon": {
